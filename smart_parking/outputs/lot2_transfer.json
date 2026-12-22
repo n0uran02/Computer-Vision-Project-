@@ -1,0 +1,71 @@
+{
+ "stages": {
+  "MOG2 only (given the true start state)": {
+   "accuracy": 0.9874698795180723,
+   "precision": 0.9942873464724364,
+   "recall": 0.9836111896015823,
+   "state_changes": 9,
+   "count_mae": 0.12400635930047695,
+   "tp": 3481,
+   "tn": 2666,
+   "fp": 20,
+   "fn": 58
+  },
+  "Edge density, one threshold": {
+   "accuracy": 0.8849799196787148,
+   "precision": 0.9712854757929883,
+   "recall": 0.8219836111896016,
+   "state_changes": 46,
+   "count_mae": 0.9030206677265501,
+   "tp": 2909,
+   "tn": 2600,
+   "fp": 86,
+   "fn": 630
+  },
+  "Edge density + tonal spread": {
+   "accuracy": 0.7508433734939759,
+   "precision": 0.6952848722986248,
+   "recall": 1.0,
+   "state_changes": 66,
+   "count_mae": 2.465818759936407,
+   "tp": 3539,
+   "tn": 1135,
+   "fp": 1551,
+   "fn": 0
+  },
+  "+ temporal smoothing": {
+   "accuracy": 0.757429718875502,
+   "precision": 0.7009308774014656,
+   "recall": 1.0,
+   "state_changes": 6,
+   "count_mae": 2.4006359300476947,
+   "tp": 3539,
+   "tn": 1176,
+   "fp": 1510,
+   "fn": 0
+  },
+  "+ MOG2 motion gate and cut reset (final)": {
+   "accuracy": 0.7609638554216868,
+   "precision": 0.7039984085935946,
+   "recall": 1.0,
+   "state_changes": 6,
+   "count_mae": 2.3656597774244834,
+   "tp": 3539,
+   "tn": 1198,
+   "fp": 1488,
+   "fn": 0
+  }
+ },
+ "bay_error": {
+  "P1": 1.0,
+  "P2": 0.0,
+  "P3": 0.0,
+  "P4": 1.0,
+  "P5": 0.033,
+  "T1": 0.062,
+  "T2": 0.301,
+  "M1": 0.0,
+  "M2": 0.0,
+  "Z1": 0.0
+ }
+}
