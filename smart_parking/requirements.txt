@@ -1,6 +1,0 @@
-opencv-python
-numpy
-scikit-learn
-pandas
-matplotlib
-PyYAML
